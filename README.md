@@ -3,10 +3,11 @@
 
 #### Skills  
 > Python, SQL, JavaScript  
-> TensorFlow, Scikit-learn, Hadoop Spark, AirFlow  
-> PostgreSQL, MySQL, Redis  
-> Vue.js, Nuxt.js, FastAPI  
-> AWS, Docker, Git ..etc 
+> TensorFlow, Scikit-learn, Spark, AirFlow  
+> PostgreSQL, MySQL, Redis, Trino  
+> Vue.js, Nuxt.js, FastAPI
+> Redash, Superset, Amplitude  
+> AWS, Linux, Docker, Kubernetes, Git ..etc 
 
 #### Education
 > Myongji University. Seoul. <br />
